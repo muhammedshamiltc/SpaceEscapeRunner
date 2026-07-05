@@ -64,8 +64,10 @@ eas build --platform android --profile production
 
 📸 Screenshots / Demo
 
+<img width="827" height="1599" alt="image" src="https://github.com/user-attachments/assets/b738b357-348b-4756-ac41-6a7c0853369a" />
+<img width="824" height="1600" alt="image" src="https://github.com/user-attachments/assets/95d22956-b14a-48a8-9163-8b37f7f9df64" />
 
-Add a screenshot or screen recording of the game here.
+
 
 
 
