@@ -1,50 +1,84 @@
-# Welcome to your Expo app 👋
+🚀 Space Escape Runner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A 2D space-dodging arcade game built with React Native and Expo. Pilot your spaceship, dodge falling asteroids, and chase your all-time high score — all rendered with pure React Native views (no images, no game engine).
 
-## Get started
+🎮 Features
 
-1. Install dependencies
 
-   ```bash
-   npm install
-   ```
+Real-time game loop — asteroids fall continuously using a setInterval-driven render loop
+Collision detection — AABB (Axis-Aligned Bounding Box) logic detects when an asteroid hits the ship
+Horizontal movement controls — on-screen buttons move the spaceship left/right with screen-boundary clamping
+Persistent high scores — saved locally on-device using AsyncStorage, so your best score survives app restarts
+Restart / replay flow — full state reset lets you play again instantly after Game Over
+Custom UI, no images — spaceship and asteroid are built entirely from styled View components
+Smooth animations — animated ship movement and a pulsing score card using the Animated API
+Gradient background — polished modern look via expo-linear-gradient
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+🛠️ Tech Stack
 
-In the output, you'll find options to open the app in a
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+React Native
+Expo (Expo Router)
+expo-linear-gradient
+@react-native-async-storage/async-storage
+TypeScript
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+📦 Getting Started
 
-When you're ready, run:
+Prerequisites
 
-```bash
-npm run reset-project
-```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Node.js (LTS recommended)
+Expo Go app installed on your phone (for quick testing)
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
+Installation
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+bashgit clone https://github.com/muhammedshamiltc/SpaceEscapeRunner.git
+cd SpaceEscapeRunner
+npm install
 
-## Join the community
+Running the app
 
-Join our community of developers creating universal apps.
+bashnpx expo start
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Scan the QR code shown in your terminal using the Expo Go app on your phone (make sure your phone and computer are on the same Wi-Fi network).
+
+🏗️ Building for Android
+
+This project uses EAS Build for generating standalone binaries.
+
+bash# Install EAS CLI
+npm install -g eas-cli
+
+# Log in to your Expo account
+eas login
+
+# Generate an installable APK
+eas build --platform android --profile preview
+
+# Generate a Play Store-ready AAB
+eas build --platform android --profile production
+
+📸 Screenshots / Demo
+
+
+Add a screenshot or screen recording of the game here.
+
+
+
+📝 How to Play
+
+
+Tap Start Game.
+Use the ◀ and ▶ buttons to move your spaceship left and right.
+Dodge falling asteroids — each one that reaches the bottom safely increases your score.
+Colliding with an asteroid ends the game and shows your final score.
+Beat your high score to save a new personal best.
+
+
+📄 License
+
+This project is open source and available for personal or educational use.
